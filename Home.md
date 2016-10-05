@@ -2,7 +2,7 @@ We have developed a holistic approach for collaborative tools that allow realtim
 
 VPET is a development by Filmakademie Baden-Wuerttemberg, Institute of Animation's R&D Labs in the scope of the EU funded Project Dreamspace (610005).
 
-v-p-e-t [Web Site](http://research.animationsinstitut.de/projects/dreamspace/vpet-virtual-production-editing-tool/)
+[VPET Web Site](http://research.animationsinstitut.de/projects/dreamspace/vpet-virtual-production-editing-tool/)
 
 [![](https://animationsinstitut.de/fileadmin/public_docs/rnd/Projects/Dreamspace/VPET_1.png)](https://www.youtube.com/watch?v=UpZidBSxsNE)
 
